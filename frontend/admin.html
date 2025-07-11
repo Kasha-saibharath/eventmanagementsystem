@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h2>Manage Events</h2>
+    <form id="eventForm">
+      <input type="text" id="title" placeholder="Event Title" required />
+      <input type="text" id="description" placeholder="Description" required />
+      <input type="date" id="date" required />
+      <input type="number" id="capacity" placeholder="Capacity" required />
+      <button type="submit">Add Event</button>
+    </form>
+    <p id="eventMsg"></p>
+
+    <h3>All Events</h3>
+    <div id="admin-event-list"></div>
+
+    <
